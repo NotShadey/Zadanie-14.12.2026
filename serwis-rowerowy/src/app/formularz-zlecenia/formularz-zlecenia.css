@@ -1,0 +1,26 @@
+.formularz {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 20px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--obramowanie);
+}
+
+.pole {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bledy {
+  margin: 0;
+  padding: 10px 16px;
+  background: #fdecea;
+  border-bottom: 1px solid #f5c2c0;
+  color: #a12622;
+}
+
+.bledy p {
+  margin: 2px 0;
+}

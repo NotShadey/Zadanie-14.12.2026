@@ -1,0 +1,19 @@
+<main class="aplikacja">
+  <h1 class="naglowek">SERWIS ROWEROWY</h1>
+
+  <app-formularz-zlecenia (dodano)="serwis.dodaj($event)" />
+
+  <app-lista-zlecen
+    [zlecenia]="serwis.zlecenia()"
+    (zrealizuj)="serwis.zrealizuj($event)"
+    (usun)="serwis.usun($event)"
+  />
+
+  <footer class="podsumowanie">
+    <span>Wszystkie: <strong>{{ serwis.liczbaWszystkich() }}</strong></span>
+    <span class="separator">|</span>
+    <span>Oczekujące: <strong>{{ serwis.liczbaOczekujacych() }}</strong></span>
+    <span class="separator">|</span>
+    <span>Przychód: <strong>{{ serwis.przychod() | number: '1.2-2' }} zł</strong></span>
+  </footer>
+</main>

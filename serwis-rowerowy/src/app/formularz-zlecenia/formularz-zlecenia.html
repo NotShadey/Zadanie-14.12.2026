@@ -1,0 +1,31 @@
+<form class="formularz" (ngSubmit)="dodaj()" novalidate>
+  <div class="pole">
+    <label for="klient">Klient:</label>
+    <input id="klient" name="klient" type="text" [(ngModel)]="klient" />
+  </div>
+
+  <div class="pole">
+    <label for="usluga">Usługa:</label>
+    <select id="usluga" name="usluga" [(ngModel)]="usluga">
+      <option value="">wybierz</option>
+      @for (u of uslugi; track u) {
+        <option [value]="u">{{ u }}</option>
+      }
+    </select>
+  </div>
+
+  <div class="pole">
+    <label for="koszt">Koszt:</label>
+    <input id="koszt" name="koszt" type="number" min="0.01" step="0.01" [(ngModel)]="koszt" />
+  </div>
+
+  <button type="submit" class="przycisk przycisk-glowny">Dodaj</button>
+</form>
+
+@if (bledy.length > 0) {
+  <div class="bledy" role="alert">
+    @for (b of bledy; track b) {
+      <p>{{ b }}</p>
+    }
+  </div>
+}

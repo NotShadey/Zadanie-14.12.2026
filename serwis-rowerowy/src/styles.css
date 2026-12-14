@@ -1,0 +1,85 @@
+:root {
+  --akcent: #2e8b57;
+  --akcent-ciemny: #1f5f3c;
+  --obramowanie: #cfd8dc;
+  --tekst: #1f2933;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 12px;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  color: var(--tekst);
+  background: #eef1f4;
+}
+
+label {
+  font-weight: 600;
+}
+
+input,
+select {
+  padding: 7px 10px;
+  border: 1px solid #b0bec5;
+  border-radius: 4px;
+  font: inherit;
+  background: #fff;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid var(--akcent);
+  outline-offset: 1px;
+}
+
+#klient,
+#szukaj {
+  width: 200px;
+}
+
+#koszt {
+  width: 110px;
+}
+
+.przycisk {
+  padding: 7px 16px;
+  border: none;
+  border-radius: 4px;
+  font: inherit;
+  font-weight: 600;
+  color: #fff;
+  cursor: pointer;
+}
+
+.przycisk:disabled {
+  background: #b0bec5;
+  cursor: not-allowed;
+}
+
+.przycisk-glowny {
+  background: var(--akcent);
+}
+
+.przycisk-glowny:hover {
+  background: var(--akcent-ciemny);
+}
+
+.przycisk-sukces {
+  background: #2f6fb5;
+}
+
+.przycisk-sukces:hover:not(:disabled) {
+  background: #24578f;
+}
+
+.przycisk-usun {
+  background: #c0392b;
+}
+
+.przycisk-usun:hover {
+  background: #962d22;
+}

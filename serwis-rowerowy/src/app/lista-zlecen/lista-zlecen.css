@@ -1,0 +1,85 @@
+.filtry {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--obramowanie);
+  background: #f7f9fb;
+}
+
+.pole {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tabela {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabela th,
+.tabela td {
+  border: 1px solid var(--obramowanie);
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.tabela tr > :first-child {
+  border-left: none;
+}
+
+.tabela tr > :last-child {
+  border-right: none;
+}
+
+.tabela th {
+  background: var(--akcent);
+  color: #fff;
+  font-weight: 600;
+}
+
+.tabela tbody tr:nth-child(even) {
+  background: #f7f9fb;
+}
+
+.tabela tbody tr:hover {
+  background: #eaf3ee;
+}
+
+.koszt {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.tabela th:nth-child(4) {
+  text-align: right;
+}
+
+.status {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  background: #fff4d6;
+  color: #7a5600;
+  font-size: 0.9em;
+}
+
+.status.zrealizowane {
+  background: #dcf3e4;
+  color: #1d6b3a;
+}
+
+.operacje {
+  white-space: nowrap;
+}
+
+.operacje .przycisk + .przycisk {
+  margin-left: 6px;
+}
+
+.brak {
+  text-align: center;
+  color: #6b7480;
+  padding: 18px;
+}
